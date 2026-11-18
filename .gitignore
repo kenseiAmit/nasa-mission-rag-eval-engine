@@ -1,0 +1,32 @@
+# Python bytecode & build artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+build/
+dist/
+*.egg-info/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Test, lint & type-check caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# Secrets & local environment overrides
+.env
+.env.*
+!.env.example
+
+# Ephemeral ChromaDB persistence directories
+chroma_db*/
+
+# Notebooks & OS metadata
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
