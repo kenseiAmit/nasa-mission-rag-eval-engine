@@ -1,0 +1,32 @@
+[
+  {
+    "category": "timeline",
+    "question": "When and where did Apollo 11 launch?",
+    "expected_answer": "NASA's Saturn V flight evaluation report records Apollo 11 (AS-506) launching at 09:32:00 EDT on July 16, 1969 from Kennedy Space Center, Complex 39, Pad A. Source: 19900066485_textract_full_text.txt."
+  },
+  {
+    "category": "mission overview",
+    "question": "What was Apollo 11's primary mission objective?",
+    "expected_answer": "The Apollo 11 mission report describes its primary objective as performing a manned lunar landing and returning safely to Earth. Source: NASA_NTRS_Archive_19710015566_textract_full_text.txt."
+  },
+  {
+    "category": "crew",
+    "question": "What did Armstrong report as he stepped onto the lunar surface?",
+    "expected_answer": "The Apollo 11 transcript records Neil Armstrong saying upon stepping onto the lunar surface that it was 'one small step for (a) man, one giant leap for mankind.' Source: a11transcript_tec_textract_full_text.txt."
+  },
+  {
+    "category": "technical",
+    "question": "In the Saturn V AS-506 flight evaluation report for Apollo 11, what launch azimuth and flight azimuth angles were used?",
+    "expected_answer": "Saturn V AS-506 (Apollo 11) lifted off on schedule on a launch azimuth of 90 degrees east of north and rolled to a flight azimuth of 72.058 degrees east of north. Source: 19900066485_textract_full_text.txt."
+  },
+  {
+    "category": "emergency",
+    "question": "What did Apollo 13's crew report after the bang?",
+    "expected_answer": "The Apollo 13 transcript records the crew reporting 'Houston, we've had a problem' with a MAIN B BUS UNDERVOLT accompanied by a 'pretty large bang' and loss of oxygen tank 2 pressure/quantity, followed by observations of venting gas from the spacecraft. Source: AS13_PAO_textract_full_text.txt and AS13_TEC_textract_full_text.txt."
+  },
+  {
+    "category": "disaster analysis",
+    "question": "What do the Challenger transcripts establish about cold conditions and a possible booster-joint cause?",
+    "expected_answer": "The Challenger pre-launch transcript reports cold pad temperatures around 24 degrees and ice-team inspections before launch, while a post-accident press conference transcript includes a reporter question speculating about cold affecting the solid rocket booster bonding agent rather than a confirmed root-cause finding. Sources: 108-AAG_STS-51L_Mission_Audio_transcript.txt and 109-AAG_STS-51L_Mission_Audio_transcript.txt."
+  }
+]
