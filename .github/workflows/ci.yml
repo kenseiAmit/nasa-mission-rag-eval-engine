@@ -1,0 +1,27 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    name: NASA RAG & RAGAS Eval Suite
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+          cache: "pip"
+      - name: Install runtime & test dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install "chromadb>=1.0.0" "openai>=1.60.0" "pytest>=8.0.0"
+      - name: Execute deterministic pytest suite
+        env:
+          PYTHONPATH: .
+          OPENAI_API_KEY: sk-test-api-key-for-unit-tests-only
+        run: pytest tests/ -v
