@@ -1,0 +1,82 @@
+{
+  "results": [
+    {
+      "category": "timeline",
+      "question": "When and where did Apollo 11 launch?",
+      "expected_answer": "NASA's Saturn V flight evaluation report records Apollo 11 (AS-506) launching at 09:32:00 EDT on July 16, 1969 from Kennedy Space Center, Complex 39, Pad A. Source: 19900066485_textract_full_text.txt.",
+      "answer": "Apollo 11 launched on July 16, 1969, at 8:32 a.m. Eastern Standard Time (EST) from Kennedy Space Center, Florida [Source 1: NASA_NTRS_Archive_19710015566_textract_full_text.txt, chunk 13; Source 2: NASA_NTRS_Archive_19710015566_textract_full_text.txt, chunk 16]. \n\n(Note: One source mentions 9:32 a.m. Eastern Daylight Time (EDT), but the majority and primary launch time recorded is 8:32 a.m. EST from Kennedy Space Center.)",
+      "scores": {
+        "response_relevancy": 0.9731011238047825,
+        "faithfulness": 1.0,
+        "context_precision": 0.9166666666361111,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "category": "mission overview",
+      "question": "What was Apollo 11's primary mission objective?",
+      "expected_answer": "The Apollo 11 mission report describes its primary objective as performing a manned lunar landing and returning safely to Earth. Source: NASA_NTRS_Archive_19710015566_textract_full_text.txt.",
+      "answer": "Apollo 11's primary mission objective was to perform a manned lunar landing and return safely to Earth. This objective was defined in the NASA Headquarters document OMSF M-D MA 500-11 and emphasized as the single primary mission goal for Apollo 11. In addition to this, there were secondary objectives related to selenological inspection and sampling, and assessing the capability and limitations of a man and his equipment in the lunar environment [Source 1: NASA_NTRS_Archive_19710015566_textract_full_text.txt, chunk 493; Source 3: NASA_NTRS_Archive_19710015566_textract_full_text.txt, chunk 13].",
+      "scores": {
+        "response_relevancy": 0.9591565701954758,
+        "faithfulness": 1.0,
+        "context_precision": 0.999999999975,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "category": "crew",
+      "question": "What did Armstrong report as he stepped onto the lunar surface?",
+      "expected_answer": "The Apollo 11 transcript records Neil Armstrong saying upon stepping onto the lunar surface that it was 'one small step for (a) man, one giant leap for mankind.' Source: a11transcript_tec_textract_full_text.txt.",
+      "answer": "As Neil Armstrong stepped onto the lunar surface, he reported that the surface was fine and powdery. He noted that he could pick it up loosely with his toe and that it adhered in fine layers like powdered charcoal to the sole and sides of his boots. He also mentioned that he only sank into the surface a small fraction of an inch. Additionally, he famously said, \"That's one small step for a man. One giant leap for mankind.\" [Source 1: a11transcript_pao_textract_full_text.txt, chunk 850]",
+      "scores": {
+        "response_relevancy": 0.8516250098122603,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999,
+        "context_recall": 0.5
+      }
+    },
+    {
+      "category": "technical",
+      "question": "In the Saturn V AS-506 flight evaluation report for Apollo 11, what launch azimuth and flight azimuth angles were used?",
+      "expected_answer": "Saturn V AS-506 (Apollo 11) lifted off on schedule on a launch azimuth of 90 degrees east of north and rolled to a flight azimuth of 72.058 degrees east of north. Source: 19900066485_textract_full_text.txt.",
+      "answer": "According to the Saturn V AS-506 flight evaluation report for Apollo 11, the launch vehicle lifted off on a launch azimuth of 90 degrees east of north and then rolled to a flight azimuth of 72.058 degrees east of north [Source 1: 19900066485_textract_full_text.txt, chunk 1].",
+      "scores": {
+        "response_relevancy": 0.8380366538690857,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999,
+        "context_recall": 1.0
+      }
+    },
+    {
+      "category": "emergency",
+      "question": "What did Apollo 13's crew report after the bang?",
+      "expected_answer": "The Apollo 13 transcript records the crew reporting 'Houston, we've had a problem' with a MAIN B BUS UNDERVOLT accompanied by a 'pretty large bang' and loss of oxygen tank 2 pressure/quantity, followed by observations of venting gas from the spacecraft. Source: AS13_PAO_textract_full_text.txt and AS13_TEC_textract_full_text.txt.",
+      "answer": "The Apollo 13 crew reported that they had taken no medication and were all feeling fine after the bang. Fred Haise gave an out-the-window description of the Earth and Moon, played back a short sample of the music they had on board, and reported that the food was fine. This was communicated prior to their scheduled 10-hour rest period at about 37 hours ground elapsed time. They had completed all items in the flight plan necessary to begin the sleep period and were preparing to rest [Source 1: AS13_PAO_textract_full_text.txt, chunk 295].",
+      "scores": {
+        "response_relevancy": 0.8830505604886761,
+        "faithfulness": 0.75,
+        "context_precision": 0.9999999999,
+        "context_recall": 0.0
+      }
+    },
+    {
+      "category": "disaster analysis",
+      "question": "What do the Challenger transcripts establish about cold conditions and a possible booster-joint cause?",
+      "expected_answer": "The Challenger pre-launch transcript reports cold pad temperatures around 24 degrees and ice-team inspections before launch, while a post-accident press conference transcript includes a reporter question speculating about cold affecting the solid rocket booster bonding agent rather than a confirmed root-cause finding. Sources: 108-AAG_STS-51L_Mission_Audio_transcript.txt and 109-AAG_STS-51L_Mission_Audio_transcript.txt.",
+      "answer": "The Challenger transcripts establish that there was concern about ice formation on the launch pad structure, specifically about ice and frost buildup that could break off at liftoff and damage the shuttle's heat protection tiles. A special crew inspected the ice formation in water located in troughs just under the solid rocket boosters on the mobile launch platform. They reported that the water was not frozen solid but only contained a little bit of slush, which was not considered a constraint for launch. This water is used to absorb acoustic energy from the solid rocket boosters at liftoff, indicating that cold conditions were monitored closely but not deemed prohibitive for launch [Source 1: 108-AAG_STS-51L_Mission_Audio_transcript.txt, chunk 38].\n\nRegarding a possible booster-joint cause, the transcripts do not provide detailed debris reports or specific conclusions about the cause of the accident related to the booster joint. It is mentioned that debris was being impounded and stored for investigation, but no detailed reports on debris or direct statements linking cold conditions to a booster-joint failure are present in the provided transcripts [Source 3 and 4: 109-AAG_STS-51L_Mission_Audio_transcript.txt, chunks 0 and 1].\n\nTherefore, while cold conditions and ice formation were monitored and found not to be a launch constraint, the transcripts do not establish a direct link or detailed evidence about a booster-joint cause related to cold conditions.",
+      "scores": {
+        "response_relevancy": 0.8490849537988171,
+        "faithfulness": 1.0,
+        "context_precision": 0.9999999999,
+        "context_recall": 0.6666666666666666
+      }
+    }
+  ],
+  "mean_scores": {
+    "response_relevancy": 0.8923,
+    "faithfulness": 0.9583,
+    "context_precision": 0.9861,
+    "context_recall": 0.6944
+  }
+}

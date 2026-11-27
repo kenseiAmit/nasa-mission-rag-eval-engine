@@ -1,0 +1,284 @@
+[
+  {
+    "question_id": 1,
+    "category": "timeline",
+    "question": "When and where did Apollo 11 launch?",
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_59dfd336a8_chunk_0008",
+        "cosine_distance": 0.3666,
+        "mission": "apollo_11",
+        "source_file": "NASA_NTRS_Archive_19710015566_textract_full_text.txt",
+        "document_category": "nasa_archive",
+        "chunk_index": 8,
+        "excerpt": "ency VOX voice-operated transmitter W west Wh watt-hour X, Y, Z spacecraft axes \u00b0C degrees Centigrade ix --- PAGE 12 --- \u00b0F degrees Fahrenheit a angle of attack H mi cro- --- PAGE 13 --- 1. SUMMARY The purpose of the Apollo 11 mission was to land men on the lu"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_59dfd336a8_chunk_0016",
+        "cosine_distance": 0.3765,
+        "mission": "apollo_11",
+        "source_file": "NASA_NTRS_Archive_19710015566_textract_full_text.txt",
+        "document_category": "nasa_archive",
+        "chunk_index": 16,
+        "excerpt": "the Apollo Program, that is, to land two men on the lunar surface and return them safely to earth. As a part of this first lunar landing, three basic experiment packages were deployed, lunar material samples were collected, and surface photographs were taken. "
+      },
+      {
+        "rank": 3,
+        "chunk_id": "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_59dfd336a8_chunk_0014",
+        "cosine_distance": 0.4129,
+        "mission": "apollo_11",
+        "source_file": "NASA_NTRS_Archive_19710015566_textract_full_text.txt",
+        "document_category": "nasa_archive",
+        "chunk_index": 14,
+        "excerpt": "he crew and the lunar material samples were placed in the Mobile Quarantine Facility for trans- port to the Lunar Receiving Laboratory in Houston, Texas. The command module was taken aboard the U.S.S. Hornet approximately 3 hours after landing. With the comple"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "apollo_11_19900066485_textract_full_text_f123edbe21_chunk_0440",
+        "cosine_distance": 0.4268,
+        "mission": "apollo_11",
+        "source_file": "19900066485_textract_full_text.txt",
+        "document_category": "technical_report",
+        "chunk_index": 440,
+        "excerpt": "07 with new ginning at 27,128 seconds. design. 22-2 --- PAGE 257 --- SECTION 23 SPACECRAFT SUMMARY The purpose of the Apollo 11 mission was to land men on the lunar surface and to return them safely. The crew was Neil A. Armstrong, Commander; Michael Collins, "
+      }
+    ]
+  },
+  {
+    "question_id": 2,
+    "category": "mission overview",
+    "question": "What was Apollo 11's primary mission objective?",
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_59dfd336a8_chunk_0493",
+        "cosine_distance": 0.3484,
+        "mission": "apollo_11",
+        "source_file": "NASA_NTRS_Archive_19710015566_textract_full_text.txt",
+        "document_category": "nasa_archive",
+        "chunk_index": 493,
+        "excerpt": "d at Houston 06:00 Flightcrew in Lunar Receiving Laboratory 10:00 July 30, 1969 Command module delivered to Lunar Receiving Laboratory 23:17 173 --- PAGE 186 --- 14. ASSESSMENT OF MISSION OBJECTIVES The single primary mission objective for the Apollo 11 missio"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "apollo_11_19900066485_textract_full_text_f123edbe21_chunk_0439",
+        "cosine_distance": 0.3794,
+        "mission": "apollo_11",
+        "source_file": "19900066485_textract_full_text.txt",
+        "document_category": "technical_report",
+        "chunk_index": 439,
+        "excerpt": "Raise the maximum pressure 18.4.2 Supply ing differential pressure in the flight. Occurred on differential spec. to an drifted 0.54 N/cm2 (0.8 psi) AS-502, AS-503, AS-504 and acceptable value. Ground above specification at AS-506 and caused no problem. tests i"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_59dfd336a8_chunk_0008",
+        "cosine_distance": 0.3897,
+        "mission": "apollo_11",
+        "source_file": "NASA_NTRS_Archive_19710015566_textract_full_text.txt",
+        "document_category": "nasa_archive",
+        "chunk_index": 8,
+        "excerpt": "ency VOX voice-operated transmitter W west Wh watt-hour X, Y, Z spacecraft axes \u00b0C degrees Centigrade ix --- PAGE 12 --- \u00b0F degrees Fahrenheit a angle of attack H mi cro- --- PAGE 13 --- 1. SUMMARY The purpose of the Apollo 11 mission was to land men on the lu"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_59dfd336a8_chunk_0014",
+        "cosine_distance": 0.3975,
+        "mission": "apollo_11",
+        "source_file": "NASA_NTRS_Archive_19710015566_textract_full_text.txt",
+        "document_category": "nasa_archive",
+        "chunk_index": 14,
+        "excerpt": "he crew and the lunar material samples were placed in the Mobile Quarantine Facility for trans- port to the Lunar Receiving Laboratory in Houston, Texas. The command module was taken aboard the U.S.S. Hornet approximately 3 hours after landing. With the comple"
+      }
+    ]
+  },
+  {
+    "question_id": 3,
+    "category": "crew",
+    "question": "What did Armstrong report as he stepped onto the lunar surface?",
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "apollo_11_a11transcript_pao_textract_full_text_ddd60cfa4c_chunk_0850",
+        "cosine_distance": 0.3992,
+        "mission": "apollo_11",
+        "source_file": "a11transcript_pao_textract_full_text.txt",
+        "document_category": "public_affairs_officer",
+        "chunk_index": 850,
+        "excerpt": "oming down the ladder now. ARMSTRONG Okay, I just checked getting back up to that first step, Buzz, it's not even collapsed too far, but it's adequate to get back up. CAPCOM Roger, we copy. ARMSTRONG It takes a pretty good little jump. CAPCOM Buzz, this is Hou"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_59dfd336a8_chunk_0015",
+        "cosine_distance": 0.4022,
+        "mission": "apollo_11",
+        "source_file": "NASA_NTRS_Archive_19710015566_textract_full_text.txt",
+        "document_category": "nasa_archive",
+        "chunk_index": 15,
+        "excerpt": "d lunar landing and to return the men safely to earth. A history of the Apollo flights is presented in appendix A. Because of the excellent performance of the entire spacecraft, only the systems per- formance that significantly differed from that of previous m"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_59dfd336a8_chunk_0032",
+        "cosine_distance": 0.4042,
+        "mission": "apollo_11",
+        "source_file": "NASA_NTRS_Archive_19710015566_textract_full_text.txt",
+        "document_category": "nasa_archive",
+        "chunk_index": 32,
+        "excerpt": "hours. Figure 3-1.- Concluded. 13 --- PAGE 26 --- 14 Commander Neil A. Armstrong, Command Module Pilot Michael Collins, and Lunar Module Pilot Edwin E. Aldrin, Jr. --- PAGE 27 --- 4. PILOTS' REPORT Prelaunch Activities All prelaunch systems operations and chec"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "apollo_11_a11transcript_pao_textract_full_text_ddd60cfa4c_chunk_0874",
+        "cosine_distance": 0.4072,
+        "mission": "apollo_11",
+        "source_file": "a11transcript_pao_textract_full_text.txt",
+        "document_category": "public_affairs_officer",
+        "chunk_index": 874,
+        "excerpt": "Great. CAPCOM I guess you're about the only person around that doesn't have TV coverage of the scene. COLUMBIA That's right. That's all right. I don't mind a bit. How is the quality of the TV? CAPCOM Oh, it's beautiful, Mike. Really is. COLUMBIA Oh, gee, that'"
+      }
+    ]
+  },
+  {
+    "question_id": 4,
+    "category": "technical",
+    "question": "In the Saturn V AS-506 flight evaluation report for Apollo 11, what launch azimuth and flight azimuth angles were used?",
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "apollo_11_19900066485_textract_full_text_f123edbe21_chunk_0001",
+        "cosine_distance": 0.3768,
+        "mission": "apollo_11",
+        "source_file": "19900066485_textract_full_text.txt",
+        "document_category": "technical_report",
+        "chunk_index": 1,
+        "excerpt": "ON WORKING GROUP --- PAGE 4 --- --- PAGE 5 --- AS-506 LAUNCH VEHICLE --- PAGE 6 --- --- PAGE 7 --- MPR-SAT-FE-69-9 SATURN V LAUNCH VEHICLE FLIGHT EVALUATION REPORT - AS-506 APOLLO 11 MISSION BY Saturn Flight Evaluation Working Group George C. Marshall Space Fl"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "apollo_11_19900066485_textract_full_text_f123edbe21_chunk_0461",
+        "cosine_distance": 0.3913,
+        "mission": "apollo_11",
+        "source_file": "19900066485_textract_full_text.txt",
+        "document_category": "technical_report",
+        "chunk_index": 461,
+        "excerpt": "EST 39A 10.207 15.0 88 1.0 360 4/10 cirrus 15.22 34.8 284 AS-504 3 Mar 69 1100 EST 39A 10.095 19.6 61 6.9 160 10/10 strato- 11.73 76.2 264 cumulus AS-505 18 May 69 1149 EDT 39B 10.190 26.7 75 8.2 125 4/10 cumulus, 2/10 14.18 42.5 270 altocumulus. 10/10 cirrus "
+      },
+      {
+        "rank": 3,
+        "chunk_id": "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_59dfd336a8_chunk_0617",
+        "cosine_distance": 0.4123,
+        "mission": "apollo_11",
+        "source_file": "NASA_NTRS_Archive_19710015566_textract_full_text.txt",
+        "document_category": "nasa_archive",
+        "chunk_index": 617,
+        "excerpt": "analysis. Launch Vehicle Launch vehicle AS-506 was the sixth in the Apollo-Saturn V series and was the fourth manned Apollo-Saturn V vehicle. The AS-506 launch vehicle was configured the same as the AS-505 launch vehicle used for the Apollo 10 mission, except "
+      },
+      {
+        "rank": 4,
+        "chunk_id": "apollo_11_nasa_ntrs_archive_19710015566_textract_full_text_59dfd336a8_chunk_0233",
+        "cosine_distance": 0.4153,
+        "mission": "apollo_11",
+        "source_file": "NASA_NTRS_Archive_19710015566_textract_full_text.txt",
+        "document_category": "nasa_archive",
+        "chunk_index": 233,
+        "excerpt": "performance was satis- factory throughout the mission. Earth launch, earth orbit, and translunar injection mon- itoring functions were normal except that the crew reported a 1.5\u00b0 pitch deviation from the expected flight director attitude indicator reading duri"
+      }
+    ]
+  },
+  {
+    "question_id": 5,
+    "category": "emergency",
+    "question": "What did Apollo 13's crew report after the bang?",
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "apollo_13_as13_pao_textract_full_text_3612aa6570_chunk_0295",
+        "cosine_distance": 0.4228,
+        "mission": "apollo_13",
+        "source_file": "AS13_PAO_textract_full_text.txt",
+        "document_category": "public_affairs_officer",
+        "chunk_index": 295,
+        "excerpt": "physical status, reporting that they've taken no medication and they're all feeling fine. Prior to that, Fred Haise gave us an out-the-window description of the earth and moon. Fred also played back a short sample of the music that they have on board the space"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "apollo_13_as13_pao_textract_full_text_3612aa6570_chunk_0291",
+        "cosine_distance": 0.4293,
+        "mission": "apollo_13",
+        "source_file": "AS13_PAO_textract_full_text.txt",
+        "document_category": "public_affairs_officer",
+        "chunk_index": 291,
+        "excerpt": "moon at a Ground Elapse Time of 77 hours, 56 minutes, 54 seconds, and the coordinates of the impact are now predicted to be 2 degrees 35 minutes south, and 28 degrees 31 minutes west. These continue to be preliminary figures and we expect that there is a good "
+      },
+      {
+        "rank": 3,
+        "chunk_id": "apollo_13_as13_pao_textract_full_text_3612aa6570_chunk_0198",
+        "cosine_distance": 0.4374,
+        "mission": "apollo_13",
+        "source_file": "AS13_PAO_textract_full_text.txt",
+        "document_category": "public_affairs_officer",
+        "chunk_index": 198,
+        "excerpt": "of the burn the ball started going (garbled) and pitch a little bit. CAP COM Okay, sounds good, we'll give Mike Wash a gold star now. Okay, Jim, standby one while I see if we have any extra questions. Jim, while we're waiting to see if they have any more quest"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "apollo_13_as13_pao_textract_full_text_3612aa6570_chunk_1660",
+        "cosine_distance": 0.441,
+        "mission": "apollo_13",
+        "source_file": "AS13_PAO_textract_full_text.txt",
+        "document_category": "public_affairs_officer",
+        "chunk_index": 1660,
+        "excerpt": "miles. PAO Apollo Control, Houston. We've just had loss of signal from Honeysuckle with Apollo 13. Our last velocity reading was 35 837 feet per second with a range to go of 1791 nautical miles. PAO Apollo 13 should have entered the earth's atmosphere at this "
+      }
+    ]
+  },
+  {
+    "question_id": 6,
+    "category": "disaster analysis",
+    "question": "What do the Challenger transcripts establish about cold conditions and a possible booster-joint cause?",
+    "retrieved_chunks": [
+      {
+        "rank": 1,
+        "chunk_id": "challenger_108_aag_sts_51l_mission_audio_transcript_13699b369a_chunk_0038",
+        "cosine_distance": 0.4934,
+        "mission": "challenger",
+        "source_file": "108-AAG_STS-51L_Mission_Audio_transcript.txt",
+        "document_category": "mission_audio",
+        "chunk_index": 38,
+        "excerpt": "board Challenger configuring cockpit switches for them [34:21] spk_2: Crew entry and on the launch pad structure Uh the ice inspection team is proceeding with their checks for ice and frost buildup [34:29] spk_2: And the concern about ice formation is that any"
+      },
+      {
+        "rank": 2,
+        "chunk_id": "challenger_107_aag_sts_51l_mission_audio_transcript_492fa85797_chunk_0000",
+        "cosine_distance": 0.5344,
+        "mission": "challenger",
+        "source_file": "107-AAG_STS-51L_Mission_Audio_transcript.txt",
+        "document_category": "mission_audio",
+        "chunk_index": 0,
+        "excerpt": "CHALLENGER STS-51L MISSION AUDIO TRANSCRIPT Audio File: 107-AAG_STS-51L_Mission_Audio Transcription Date: 2025-07-13T12:33:40.358878 ================================================================================ SPEAKER-SEGMENTED TRANSCRIPT: ----------------"
+      },
+      {
+        "rank": 3,
+        "chunk_id": "challenger_109_aag_sts_51l_mission_audio_transcript_3edbb96955_chunk_0000",
+        "cosine_distance": 0.5433,
+        "mission": "challenger",
+        "source_file": "109-AAG_STS-51L_Mission_Audio_transcript.txt",
+        "document_category": "mission_audio",
+        "chunk_index": 0,
+        "excerpt": "CHALLENGER STS-51L MISSION AUDIO TRANSCRIPT Audio File: 109-AAG_STS-51L_Mission_Audio Transcription Date: 2025-07-12T21:15:35.071978 ================================================================================ SPEAKER-SEGMENTED TRANSCRIPT: ----------------"
+      },
+      {
+        "rank": 4,
+        "chunk_id": "challenger_109_aag_sts_51l_mission_audio_transcript_3edbb96955_chunk_0001",
+        "cosine_distance": 0.549,
+        "mission": "challenger",
+        "source_file": "109-AAG_STS-51L_Mission_Audio_transcript.txt",
+        "document_category": "mission_audio",
+        "chunk_index": 1,
+        "excerpt": "at in great detail I do not have any detailed reports right now on debris [00:31] spk_0: Bruce Nichols Mr [00:33] spk_1: Moore uh [00:34] spk_1: with all the delays that you experienced last week [00:38] spk_0: the delay again Was there any pressure building t"
+      }
+    ]
+  }
+]

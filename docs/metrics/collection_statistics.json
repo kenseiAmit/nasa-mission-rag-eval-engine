@@ -1,0 +1,35 @@
+{
+  "collection_info": {
+    "collection_name": "nasa_space_missions_text",
+    "document_count": 8046,
+    "metadata": {
+      "embedding_model": "text-embedding-3-small",
+      "hnsw:space": "cosine"
+    }
+  },
+  "collection_statistics": {
+    "collection_name": "nasa_space_missions_text",
+    "total_documents": 8046,
+    "missions": {
+      "apollo_11": 4312,
+      "apollo_13": 3182,
+      "challenger": 552
+    },
+    "data_types": {
+      "textract_extracted": 4978,
+      "transcript": 3068
+    },
+    "document_categories": {
+      "technical_report": 487,
+      "flight_plan": 309,
+      "nasa_archive": 629,
+      "public_affairs_officer": 3110,
+      "technical": 2528,
+      "command_module": 431,
+      "mission_audio": 552
+    },
+    "file_types": {
+      "text": 8046
+    }
+  }
+}
